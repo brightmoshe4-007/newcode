@@ -1,0 +1,8 @@
+{
+  "name": "Minimalissimo",
+  "description": "A visually stunning, production-ready, interactive website inspired by dark minimalist editorial design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
